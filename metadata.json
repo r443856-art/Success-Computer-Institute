@@ -1,0 +1,6 @@
+{
+  "name": "Success Institute",
+  "description": "Digital education and management platform for Success Computer Institute featuring courses, online admissions, student portal, exams, results, certificate verification, typing practice, and franchise applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

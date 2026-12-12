@@ -1,0 +1,621 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user account and RBAC role assignment.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Firebase Auth UID" },
+        "email": { "type": "string", "description": "Verified user email" },
+        "displayName": { "type": "string", "description": "Full display name" },
+        "photoUrl": { "type": "string", "description": "Profile image URI or URL" },
+        "role": { "type": "string", "enum": ["student", "teacher", "admin", "super_admin"] },
+        "studentCode": { "type": "string", "description": "Assigned institute student ID" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "email", "displayName", "role", "createdAt", "updatedAt"]
+    },
+    "RoleGrant": {
+      "title": "RoleGrant",
+      "description": "Trusted admin or teacher role registry document keyed by UID.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "email": { "type": "string" },
+        "role": { "type": "string", "enum": ["admin", "super_admin", "teacher"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "email", "role", "createdAt"]
+    },
+    "Course": {
+      "title": "Course",
+      "description": "Institute course catalog item across Computer, Others, and Electrician tracks.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "code": { "type": "string" },
+        "category": { "type": "string", "enum": ["COMPUTER", "OTHERS", "ELECTRICIAN"] },
+        "shortDescription": { "type": "string" },
+        "overview": { "type": "string" },
+        "duration": { "type": "string" },
+        "eligibility": { "type": "string" },
+        "fee": { "type": "integer" },
+        "modules": { "type": "array" },
+        "outcomes": { "type": "array" },
+        "careers": { "type": "array" },
+        "certificateInfo": { "type": "string" },
+        "featured": { "type": "boolean" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "code", "category", "duration", "eligibility", "fee", "published", "createdAt", "updatedAt"]
+    },
+    "Admission": {
+      "title": "Admission",
+      "description": "Online admission form submission and status lifecycle.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "applicationNumber": { "type": "string" },
+        "fullName": { "type": "string" },
+        "fatherName": { "type": "string" },
+        "motherName": { "type": "string" },
+        "dob": { "type": "string" },
+        "gender": { "type": "string" },
+        "mobile": { "type": "string" },
+        "whatsapp": { "type": "string" },
+        "email": { "type": "string" },
+        "photoUri": { "type": "string" },
+        "address": { "type": "string" },
+        "village": { "type": "string" },
+        "postOffice": { "type": "string" },
+        "policeStation": { "type": "string" },
+        "district": { "type": "string" },
+        "state": { "type": "string" },
+        "pinCode": { "type": "string" },
+        "qualification": { "type": "string" },
+        "previousSchool": { "type": "string" },
+        "courseId": { "type": "string" },
+        "courseName": { "type": "string" },
+        "batch": { "type": "string" },
+        "admissionDate": { "type": "string" },
+        "notes": { "type": "string" },
+        "status": { "type": "string", "enum": ["SUBMITTED", "PENDING", "UNDER_REVIEW", "APPROVED", "REJECTED", "ADMITTED"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "applicationNumber", "fullName", "fatherName", "mobile", "courseName", "batch", "status", "createdAt", "updatedAt"]
+    },
+    "StudentRecord": {
+      "title": "StudentRecord",
+      "description": "Enrolled student academic profile managed by Admin.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "studentCode": { "type": "string" },
+        "admissionNumber": { "type": "string" },
+        "fullName": { "type": "string" },
+        "fatherName": { "type": "string" },
+        "mobile": { "type": "string" },
+        "email": { "type": "string" },
+        "courseId": { "type": "string" },
+        "courseName": { "type": "string" },
+        "batch": { "type": "string" },
+        "teacherName": { "type": "string" },
+        "admissionDate": { "type": "string" },
+        "startDate": { "type": "string" },
+        "expiryDate": { "type": "string" },
+        "progressPercent": { "type": "integer" },
+        "active": { "type": "boolean" },
+        "photoUri": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "studentCode", "admissionNumber", "fullName", "courseName", "batch", "active", "createdAt", "updatedAt"]
+    },
+    "FranchiseApplication": {
+      "title": "FranchiseApplication",
+      "description": "Educational franchise partnership application.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "franchiseId": { "type": "string" },
+        "applicantName": { "type": "string" },
+        "fatherName": { "type": "string" },
+        "mobile": { "type": "string" },
+        "whatsapp": { "type": "string" },
+        "email": { "type": "string" },
+        "address": { "type": "string" },
+        "village": { "type": "string" },
+        "postOffice": { "type": "string" },
+        "district": { "type": "string" },
+        "state": { "type": "string" },
+        "pinCode": { "type": "string" },
+        "qualification": { "type": "string" },
+        "occupation": { "type": "string" },
+        "proposedCenterName": { "type": "string" },
+        "proposedLocation": { "type": "string" },
+        "roomsCount": { "type": "integer" },
+        "computersCount": { "type": "integer" },
+        "infrastructure": { "type": "string" },
+        "investmentCapacity": { "type": "string" },
+        "reason": { "type": "string" },
+        "status": { "type": "string", "enum": ["PENDING", "UNDER_REVIEW", "CONTACTED", "APPROVED", "REJECTED"] },
+        "internalNotes": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "applicantName", "mobile", "proposedCenterName", "proposedLocation", "status", "createdAt", "updatedAt"]
+    },
+    "Exam": {
+      "title": "Exam",
+      "description": "Online examination definition.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "courseName": { "type": "string" },
+        "subject": { "type": "string" },
+        "examType": { "type": "string" },
+        "durationMinutes": { "type": "integer" },
+        "totalMarks": { "type": "integer" },
+        "passingMarks": { "type": "integer" },
+        "negativeMarks": { "type": "number" },
+        "questionCount": { "type": "integer" },
+        "retakeAllowed": { "type": "boolean" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "courseName", "subject", "durationMinutes", "totalMarks", "passingMarks", "published", "createdAt", "updatedAt"]
+    },
+    "ExamQuestion": {
+      "title": "ExamQuestion",
+      "description": "MCQ question inside an exam subcollection.",
+      "type": "object",
+      "properties": {
+        "questionText": { "type": "string" },
+        "options": { "type": "array" },
+        "correctIndex": { "type": "integer" },
+        "marks": { "type": "integer" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["questionText", "options", "correctIndex", "marks", "published", "createdAt"]
+    },
+    "ExamAttempt": {
+      "title": "ExamAttempt",
+      "description": "Student exam submission and computed score.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "studentCode": { "type": "string" },
+        "studentName": { "type": "string" },
+        "examId": { "type": "string" },
+        "examTitle": { "type": "string" },
+        "courseName": { "type": "string" },
+        "subject": { "type": "string" },
+        "totalQuestions": { "type": "integer" },
+        "correctCount": { "type": "integer" },
+        "wrongCount": { "type": "integer" },
+        "unansweredCount": { "type": "integer" },
+        "totalMarks": { "type": "number" },
+        "obtainedMarks": { "type": "number" },
+        "percentage": { "type": "number" },
+        "grade": { "type": "string" },
+        "passed": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "examId", "examTitle", "totalQuestions", "totalMarks", "obtainedMarks", "percentage", "grade", "passed", "createdAt", "updatedAt"]
+    },
+    "ResultRecord": {
+      "title": "ResultRecord",
+      "description": "Official exam result marksheet published by admin.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "studentCode": { "type": "string" },
+        "rollNumber": { "type": "string" },
+        "studentName": { "type": "string" },
+        "courseName": { "type": "string" },
+        "examId": { "type": "string" },
+        "examName": { "type": "string" },
+        "subject": { "type": "string" },
+        "totalMarks": { "type": "integer" },
+        "obtainedMarks": { "type": "integer" },
+        "percentage": { "type": "number" },
+        "grade": { "type": "string" },
+        "passed": { "type": "boolean" },
+        "examDate": { "type": "string" },
+        "publishedDate": { "type": "string" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "studentCode", "rollNumber", "studentName", "examId", "examName", "totalMarks", "obtainedMarks", "grade", "passed", "published", "createdAt", "updatedAt"]
+    },
+    "Certificate": {
+      "title": "Certificate",
+      "description": "Verifiable student certificate issued by admin.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "certificateNumber": { "type": "string" },
+        "studentCode": { "type": "string" },
+        "studentName": { "type": "string" },
+        "courseName": { "type": "string" },
+        "courseDuration": { "type": "string" },
+        "issueDate": { "type": "string" },
+        "examResult": { "type": "string" },
+        "status": { "type": "string", "enum": ["VALID", "REVOKED"] },
+        "publicVerifiable": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "certificateNumber", "studentCode", "studentName", "courseName", "status", "publicVerifiable", "createdAt", "updatedAt"]
+    },
+    "Scholarship": {
+      "title": "Scholarship",
+      "description": "Scholarship program details.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "eligibility": { "type": "string" },
+        "prizeDetails": { "type": "string" },
+        "rules": { "type": "string" },
+        "deadline": { "type": "string" },
+        "examDate": { "type": "string" },
+        "winnersNote": { "type": "string" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "eligibility", "prizeDetails", "published", "createdAt", "updatedAt"]
+    },
+    "ScholarshipApplication": {
+      "title": "ScholarshipApplication",
+      "description": "Student scholarship online application.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "scholarshipId": { "type": "string" },
+        "scholarshipTitle": { "type": "string" },
+        "applicantName": { "type": "string" },
+        "mobile": { "type": "string" },
+        "email": { "type": "string" },
+        "qualification": { "type": "string" },
+        "marksPercent": { "type": "string" },
+        "statement": { "type": "string" },
+        "status": { "type": "string", "enum": ["PENDING", "APPROVED", "REJECTED"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "scholarshipId", "scholarshipTitle", "applicantName", "mobile", "status", "createdAt", "updatedAt"]
+    },
+    "Notice": {
+      "title": "Notice",
+      "description": "Institute notice board announcement.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "description": { "type": "string" },
+        "publishDate": { "type": "string" },
+        "importantDate": { "type": "string" },
+        "attachmentLabel": { "type": "string" },
+        "pinned": { "type": "boolean" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "description", "publishDate", "pinned", "published", "createdAt", "updatedAt"]
+    },
+    "GalleryItem": {
+      "title": "GalleryItem",
+      "description": "Photo or video gallery entry.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "mediaType": { "type": "string", "enum": ["IMAGE", "VIDEO"] },
+        "mediaUrl": { "type": "string" },
+        "caption": { "type": "string" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "mediaType", "published", "createdAt", "updatedAt"]
+    },
+    "StudentReview": {
+      "title": "StudentReview",
+      "description": "Student testimonial requiring admin approval.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "studentName": { "type": "string" },
+        "courseName": { "type": "string" },
+        "rating": { "type": "integer" },
+        "comment": { "type": "string" },
+        "reviewDate": { "type": "string" },
+        "approved": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "studentName", "courseName", "rating", "comment", "approved", "createdAt", "updatedAt"]
+    },
+    "AttendanceRecord": {
+      "title": "AttendanceRecord",
+      "description": "Daily student attendance entry.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "studentCode": { "type": "string" },
+        "studentName": { "type": "string" },
+        "courseName": { "type": "string" },
+        "batch": { "type": "string" },
+        "classDate": { "type": "string" },
+        "status": { "type": "string", "enum": ["PRESENT", "ABSENT"] },
+        "markedBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "studentCode", "studentName", "courseName", "batch", "classDate", "status", "createdAt", "updatedAt"]
+    },
+    "ClassRoutine": {
+      "title": "ClassRoutine",
+      "description": "Class schedule entry.",
+      "type": "object",
+      "properties": {
+        "courseName": { "type": "string" },
+        "batch": { "type": "string" },
+        "dayOfWeek": { "type": "string" },
+        "classDate": { "type": "string" },
+        "startTime": { "type": "string" },
+        "endTime": { "type": "string" },
+        "subject": { "type": "string" },
+        "teacherName": { "type": "string" },
+        "room": { "type": "string" },
+        "status": { "type": "string" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["courseName", "batch", "dayOfWeek", "startTime", "endTime", "subject", "teacherName", "published", "createdAt", "updatedAt"]
+    },
+    "StudyMaterial": {
+      "title": "StudyMaterial",
+      "description": "Digital study material, PDF, tutorial, or assignment.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "courseName": { "type": "string" },
+        "subject": { "type": "string" },
+        "materialType": { "type": "string" },
+        "description": { "type": "string" },
+        "resourceUrl": { "type": "string" },
+        "contentSummary": { "type": "string" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "courseName", "subject", "materialType", "published", "createdAt", "updatedAt"]
+    },
+    "FeeRecord": {
+      "title": "FeeRecord",
+      "description": "Student fee and installment payment record.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "studentCode": { "type": "string" },
+        "studentName": { "type": "string" },
+        "courseName": { "type": "string" },
+        "admissionFee": { "type": "integer" },
+        "courseFee": { "type": "integer" },
+        "totalFee": { "type": "integer" },
+        "paidFee": { "type": "integer" },
+        "dueFee": { "type": "integer" },
+        "status": { "type": "string", "enum": ["PAID", "PARTIAL", "DUE"] },
+        "lastPaymentDate": { "type": "string" },
+        "paymentMethod": { "type": "string" },
+        "receiptNumber": { "type": "string" },
+        "notes": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "studentCode", "studentName", "courseName", "totalFee", "paidFee", "dueFee", "status", "createdAt", "updatedAt"]
+    },
+    "TypingScore": {
+      "title": "TypingScore",
+      "description": "Typing practice session result and leaderboard entry.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "studentName": { "type": "string" },
+        "language": { "type": "string", "enum": ["ENGLISH", "BENGALI"] },
+        "difficulty": { "type": "string" },
+        "mode": { "type": "string" },
+        "durationSeconds": { "type": "integer" },
+        "wpm": { "type": "integer" },
+        "cpm": { "type": "integer" },
+        "accuracy": { "type": "integer" },
+        "correctWords": { "type": "integer" },
+        "wrongWords": { "type": "integer" },
+        "score": { "type": "integer" },
+        "leaderboardPublic": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "studentName", "language", "difficulty", "durationSeconds", "wpm", "cpm", "accuracy", "score", "leaderboardPublic", "createdAt"]
+    },
+    "PracticeRegistration": {
+      "title": "PracticeRegistration",
+      "description": "Computer Practice Center and Lifetime Practice Card registration.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "studentName": { "type": "string" },
+        "mobile": { "type": "string" },
+        "courseName": { "type": "string" },
+        "cardNumber": { "type": "string" },
+        "preferredSlot": { "type": "string" },
+        "practiceFocus": { "type": "string" },
+        "status": { "type": "string", "enum": ["PENDING", "ACTIVE", "REVOKED"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "studentName", "mobile", "courseName", "cardNumber", "status", "createdAt", "updatedAt"]
+    },
+    "ContactMessage": {
+      "title": "ContactMessage",
+      "description": "Contact form inquiry message.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "mobile": { "type": "string" },
+        "email": { "type": "string" },
+        "subject": { "type": "string" },
+        "message": { "type": "string" },
+        "status": { "type": "string", "enum": ["NEW", "REPLIED"] },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "mobile", "subject", "message", "status", "createdAt", "updatedAt"]
+    },
+    "FaqItem": {
+      "title": "FaqItem",
+      "description": "Frequently asked question entry.",
+      "type": "object",
+      "properties": {
+        "topic": { "type": "string" },
+        "question": { "type": "string" },
+        "answer": { "type": "string" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["topic", "question", "answer", "published", "createdAt", "updatedAt"]
+    },
+    "Achievement": {
+      "title": "Achievement",
+      "description": "Student achievement and success story.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "studentName": { "type": "string" },
+        "category": { "type": "string" },
+        "description": { "type": "string" },
+        "achievementDate": { "type": "string" },
+        "badgeLabel": { "type": "string" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "studentName", "category", "description", "published", "createdAt", "updatedAt"]
+    },
+    "NotificationItem": {
+      "title": "NotificationItem",
+      "description": "Internal notification for students and admins.",
+      "type": "object",
+      "properties": {
+        "targetUserId": { "type": "string" },
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "message": { "type": "string" },
+        "readFlag": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["targetUserId", "title", "category", "message", "readFlag", "createdAt"]
+    },
+    "DownloadItem": {
+      "title": "DownloadItem",
+      "description": "Download center document record.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "description": { "type": "string" },
+        "fileFormat": { "type": "string" },
+        "resourceUrl": { "type": "string" },
+        "published": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "category", "fileFormat", "published", "createdAt", "updatedAt"]
+    },
+    "InstituteSettings": {
+      "title": "InstituteSettings",
+      "description": "Editable branding, chairman profile, social links, and legal policies.",
+      "type": "object",
+      "properties": {
+        "publicFlag": { "type": "boolean" },
+        "instituteName": { "type": "string" },
+        "chairmanName": { "type": "string" },
+        "chairmanQualification": { "type": "string" },
+        "chairmanDesignation": { "type": "string" },
+        "chairmanMessage": { "type": "string" },
+        "address": { "type": "string" },
+        "phone": { "type": "string" },
+        "whatsapp": { "type": "string" },
+        "email": { "type": "string" },
+        "officeHours": { "type": "string" },
+        "logoUri": { "type": "string" },
+        "chairmanPhotoUri": { "type": "string" },
+        "facebookUrl": { "type": "string" },
+        "youtubeUrl": { "type": "string" },
+        "instagramUrl": { "type": "string" },
+        "admissionBannerText": { "type": "string" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["publicFlag", "instituteName", "chairmanName", "address", "phone", "email", "updatedAt"]
+    },
+    "LegalPage": {
+      "title": "LegalPage",
+      "description": "Editable legal and policy document.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "publicFlag": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "title", "content", "publicFlag", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": { "schema": { "$ref": "#/entities/UserProfile" }, "description": "User accounts and roles" },
+    "/admins/{userId}": { "schema": { "$ref": "#/entities/RoleGrant" }, "description": "Admin role grants" },
+    "/teachers/{userId}": { "schema": { "$ref": "#/entities/RoleGrant" }, "description": "Teacher role grants" },
+    "/courses/{courseId}": { "schema": { "$ref": "#/entities/Course" }, "description": "Course catalog" },
+    "/admissions/{admissionId}": { "schema": { "$ref": "#/entities/Admission" }, "description": "Online admission forms" },
+    "/students/{studentId}": { "schema": { "$ref": "#/entities/StudentRecord" }, "description": "Enrolled student records" },
+    "/franchise_applications/{applicationId}": { "schema": { "$ref": "#/entities/FranchiseApplication" }, "description": "Franchise applications" },
+    "/exams/{examId}": { "schema": { "$ref": "#/entities/Exam" }, "description": "Online exams" },
+    "/exams/{examId}/questions/{questionId}": { "schema": { "$ref": "#/entities/ExamQuestion" }, "description": "Exam MCQ questions" },
+    "/exam_attempts/{attemptId}": { "schema": { "$ref": "#/entities/ExamAttempt" }, "description": "Exam attempt results" },
+    "/results/{resultId}": { "schema": { "$ref": "#/entities/ResultRecord" }, "description": "Published exam results" },
+    "/certificates/{certificateId}": { "schema": { "$ref": "#/entities/Certificate" }, "description": "Issued certificates" },
+    "/scholarships/{scholarshipId}": { "schema": { "$ref": "#/entities/Scholarship" }, "description": "Scholarship programs" },
+    "/scholarship_applications/{appId}": { "schema": { "$ref": "#/entities/ScholarshipApplication" }, "description": "Scholarship applications" },
+    "/notices/{noticeId}": { "schema": { "$ref": "#/entities/Notice" }, "description": "Notice board entries" },
+    "/gallery/{itemId}": { "schema": { "$ref": "#/entities/GalleryItem" }, "description": "Gallery items" },
+    "/reviews/{reviewId}": { "schema": { "$ref": "#/entities/StudentReview" }, "description": "Student testimonials" },
+    "/attendance/{recordId}": { "schema": { "$ref": "#/entities/AttendanceRecord" }, "description": "Attendance logs" },
+    "/class_routines/{routineId}": { "schema": { "$ref": "#/entities/ClassRoutine" }, "description": "Class routines" },
+    "/study_materials/{materialId}": { "schema": { "$ref": "#/entities/StudyMaterial" }, "description": "Study materials" },
+    "/fees/{feeId}": { "schema": { "$ref": "#/entities/FeeRecord" }, "description": "Fee records" },
+    "/typing_scores/{scoreId}": { "schema": { "$ref": "#/entities/TypingScore" }, "description": "Typing practice scores" },
+    "/practice_registrations/{regId}": { "schema": { "$ref": "#/entities/PracticeRegistration" }, "description": "Computer practice center registrations" },
+    "/contact_messages/{msgId}": { "schema": { "$ref": "#/entities/ContactMessage" }, "description": "Contact messages" },
+    "/faqs/{faqId}": { "schema": { "$ref": "#/entities/FaqItem" }, "description": "Frequently asked questions" },
+    "/achievements/{achievementId}": { "schema": { "$ref": "#/entities/Achievement" }, "description": "Student achievements" },
+    "/notifications/{notificationId}": { "schema": { "$ref": "#/entities/NotificationItem" }, "description": "Internal notifications" },
+    "/downloads/{downloadId}": { "schema": { "$ref": "#/entities/DownloadItem" }, "description": "Download center items" },
+    "/institute_settings/{settingId}": { "schema": { "$ref": "#/entities/InstituteSettings" }, "description": "Institute settings" },
+    "/legal_pages/{pageId}": { "schema": { "$ref": "#/entities/LegalPage" }, "description": "Editable legal and policy pages" }
+  }
+}

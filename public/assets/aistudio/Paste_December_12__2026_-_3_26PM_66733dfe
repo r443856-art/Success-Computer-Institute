@@ -1,0 +1,1571 @@
+# Build a Complete Professional Education Website & Management System
+
+Create a complete, modern, premium, fully responsive educational website and digital management platform for **SUCCESS COMPUTER INSTITUTE**.
+
+Do not create only a simple landing page. Build a complete education website with a functional backend, database, student portal, admin dashboard, online admission system, examination system, course management, result portal, certificate verification, scholarship system, typing practice, computer practice center, and franchise application system.
+
+The website must look like a premium professional educational institution website.
+
+---
+
+## 1. Institute Branding & Information
+
+**Institute Name:** SUCCESS COMPUTER INSTITUTE
+
+**Chairman:** Rahul SK
+
+**Qualification:** B.Pharm
+
+**Designation:** Chairman
+
+**Address:** Kalukhali Bypass More, Bhagwangola, Murshidabad, West Bengal – 742135, India
+
+**Phone / WhatsApp:** 6369026191
+
+**Email:** scircsm@gmail.com
+
+Use the institute name consistently throughout the website.
+
+Do not add “Online Service Center” to the institute name.
+
+### Design Theme
+
+- Premium modern educational technology design
+- Navy blue, white and cyan accent colors
+- Professional typography
+- Clean layout and modern UI
+- Responsive desktop, tablet and mobile design
+- Smooth animations and subtle hover effects
+- Beautiful gradients and modern cards
+- Professional icons
+- Attractive educational illustrations and images
+- Fast loading and SEO-friendly
+- Light and dark mode
+- Bengali and English language options
+
+Create a professional logo area with an option to upload the official logo from the admin panel.
+
+---
+
+# 2. Main Navigation Menu
+
+Create a responsive navbar with the following menu items:
+
+1. Home
+2. About Us
+3. All Courses
+4. Electrician Course
+5. Online Admission
+6. Scholarship
+7. Gallery
+8. Notice Board
+9. Exam & Results
+10. Certificate Verification
+11. Typing Practice
+12. Study Materials
+13. Computer Practice
+14. Franchise / Partner With Us
+15. Contact Us
+16. Student Login
+17. Admin Login
+
+Use dropdown menus where necessary.
+
+The navbar should be sticky while scrolling and should have a professional mobile menu.
+
+---
+
+# 3. Home Page
+
+Create an attractive homepage with the following sections.
+
+### Hero Section
+
+Main headline:
+
+**BUILD YOUR FUTURE WITH DIGITAL SKILLS**
+
+Subheadline:
+
+Learn Computer Technology, Professional Skills and Career-Oriented Courses with SUCCESS COMPUTER INSTITUTE.
+
+Show:
+
+- Admission Open 2027
+- Professional Computer Training
+- Practical Learning
+- Career Development
+- Experienced Teachers
+- Student Support
+
+Buttons:
+
+- Apply for Admission
+- Explore Courses
+- Student Login
+- Contact Us
+
+Use an attractive modern hero illustration showing students, computers, technology, digital learning or a computer lab.
+
+### Welcome Section
+
+Title: Welcome to Success Computer Institute
+
+Introduce the institute as an educational center focused on computer education, practical skills, digital technology and career development.
+
+### Course Categories
+
+Show category cards:
+
+- Computer Courses
+- Others Courses
+- Electrician Training
+- Professional & Career Education
+
+Each card must have an image, short description and Explore button.
+
+### Why Choose Us?
+
+Create attractive feature cards:
+
+- Practical Computer Training
+- Experienced Guidance
+- Modern Learning Environment
+- Individual Student Support
+- Lifetime Computer Practice Facility
+- Free Wi-Fi Facility
+- Affordable Course Fees
+- Career-Oriented Education
+- Online Student Portal
+- Regular Examinations
+
+### Admission Section
+
+Create an Admission Open 2027 promotional section with:
+
+- Admission information
+- Available courses
+- Scholarship opportunities
+- Admission button
+- Contact / WhatsApp button
+
+### Scholarship Highlights
+
+Show current scholarship opportunities, eligibility, prizes and application links.
+
+All scholarship information must be editable from Admin Panel.
+
+### Student Achievements
+
+Display:
+
+- Top students
+- Exam toppers
+- Scholarship winners
+- Competition winners
+- Certificates
+- Student success stories
+
+### Notice Board Preview
+
+Show the latest notices, admission updates, exam announcements, holidays, results and events.
+
+### Gallery Preview
+
+Show classroom, computer lab, students, events, competitions and activities.
+
+### Student Reviews
+
+Show approved testimonials from students.
+
+### Franchise Banner
+
+Create an attractive section:
+
+**START YOUR OWN EDUCATION CENTER WITH SUCCESS COMPUTER INSTITUTE**
+
+Button: Become a Franchise Partner
+
+### Contact CTA
+
+Create a final attractive call-to-action section encouraging students to enroll.
+
+---
+
+# 4. About Us Page
+
+Create a complete About Us page containing:
+
+- Institute Introduction
+- History of the Institute
+- Chairman Profile
+- Chairman Message
+- Vision
+- Mission
+- Objectives
+- Educational Philosophy
+- Teaching Method
+- Practical Learning Approach
+- Facilities
+- Achievements
+- Why Students Choose Us
+
+### Chairman Profile
+
+Name: Rahul SK
+
+Qualification: B.Pharm
+
+Designation: Chairman, Success Computer Institute
+
+Provide a professional profile section with photo upload functionality from Admin Panel.
+
+Do not invent any government approval, affiliation, accreditation, university partnership, or certification claim. Display only credentials that are verified and entered by the administrator.
+
+---
+
+# 5. All Courses – Course Management System
+
+Create a complete course listing page.
+
+Divide all courses into two main categories:
+
+## Category A: Computer Courses
+
+Include:
+
+- CCA – Certificate in Computer Application
+- CCCO
+- CCA / Basic Computer
+- DCA – Diploma in Computer Application
+- ADCA – Advanced Diploma in Computer Application
+- DCBA
+- CDTP
+- DCHT
+- DCM
+- DOAM
+- Tally with GST
+- Computer Typing
+- MS Office
+- MS Word
+- MS Excel
+- MS PowerPoint
+- Advanced Excel
+- Graphic Design
+- Web Design
+- Programming
+- AI & Digital Technology
+
+## Category B: Others Courses
+
+Include:
+
+- Hotel Management
+- D.Pharm – Diploma in Pharmacy
+- B.Pharm – Bachelor of Pharmacy
+- Secondary Education – Class 10
+- Higher Secondary Education – Class 12
+
+Category title:
+
+**Explore More Career Opportunities with Success Computer Institute**
+
+For every course, create:
+
+- Course thumbnail image
+- Course name
+- Short description
+- Duration
+- Eligibility
+- Course fee
+- Course overview
+- Subjects / Modules
+- Learning outcomes
+- Career opportunities
+- Admission details
+- Certificate details where applicable
+- View Details button
+- Apply Now button
+- Enquire Now button
+
+All course details, images, fees, duration, eligibility and descriptions must be editable from Admin Panel.
+
+Create a filter system:
+
+- All Courses
+- Computer Courses
+- Others Courses
+
+Add search functionality to search courses by name.
+
+Create a separate dynamic details page for every course.
+
+Course details must be loaded from the database, not hardcoded static content.
+
+For Pharmacy courses, clearly mention that eligibility depends on applicable PCI, university, board and institutional admission rules. Do not promise admission to students who do not meet the required eligibility.
+
+---
+
+# 6. Electrician Course Page
+
+Create a dedicated professional Electrician Training page.
+
+Include:
+
+- Course introduction
+- Basic electrical knowledge
+- Electrical tools
+- Electrical components
+- Domestic wiring
+- Switches and sockets
+- Circuit connections
+- Series and parallel circuits
+- Fuse and MCB
+- Electrical safety
+- Practical training
+- Wiring demonstrations
+- Course duration
+- Eligibility
+- Admission information
+- Career opportunities
+- Enquiry form
+- Apply Now button
+
+Include attractive electrician training images.
+
+---
+
+# 7. Online Admission System
+
+Build a fully functional online admission application system.
+
+### Admission Form Fields
+
+- Student Full Name
+- Father's Name
+- Mother's Name
+- Date of Birth
+- Gender
+- Student Mobile Number
+- WhatsApp Number
+- Email
+- Student Photo Upload
+- Full Address
+- Village
+- Post Office
+- Police Station
+- District
+- State
+- PIN Code
+- Educational Qualification
+- Previous School / College
+- Course Selection
+- Batch Selection
+- Admission Date
+- Additional Information
+- Terms & Conditions Checkbox
+
+### Admission Features
+
+- Form validation
+- Photo upload
+- Submit application
+- Automatic application number generation
+- Success confirmation
+- Printable application form
+- Admission status tracking
+- Admin notification for new applications
+
+### Application Status
+
+- Submitted
+- Pending
+- Under Review
+- Approved
+- Rejected
+- Admitted
+
+Students should be able to check admission status using their application number and registered mobile number.
+
+Admin can view, search, filter, approve, reject and manage all admission applications.
+
+---
+
+# 8. Student Portal
+
+Create a secure Student Login system.
+
+Students must log in using their Student ID / username and password.
+
+### Student Dashboard
+
+Display:
+
+- Welcome message
+- Student photo
+- Student Name
+- Student ID
+- Admission Number
+- Course Name
+- Batch
+- Admission Date
+- Course Start Date
+- Course Expiry Date
+- Teacher Information
+- Course Progress
+- Attendance Summary
+- Fees Summary
+- Upcoming Classes
+- Upcoming Exams
+- Latest Notices
+- Notifications
+
+### Student Portal Menu
+
+- Dashboard
+- My Profile
+- My Course
+- Attendance
+- Class Routine
+- Study Materials
+- Online Exams
+- Exam Results
+- Certificate
+- Fee Details
+- Download Center
+- Typing Practice
+- Computer Practice
+- Notices
+- Change Password
+- Logout
+
+Each student must only be able to access their own private information.
+
+Implement secure authentication and authorization.
+
+---
+
+# 9. Student Management System
+
+Create a complete Student Management System in the Admin Panel.
+
+Admin can:
+
+- Add Student
+- Edit Student
+- Delete Student
+- Search Student
+- Filter Student
+- View Student Profile
+- Upload Student Photo
+- Assign Course
+- Assign Batch
+- Assign Teacher
+- Generate Student ID
+- Generate Admission Number
+- Manage Admission Date
+- Manage Course Start Date
+- Manage Course Expiry Date
+- Activate / Deactivate Student
+- Manage Attendance
+- Manage Fees
+- Manage Exams
+- Manage Results
+- Manage Certificates
+
+Create a detailed student profile page.
+
+Include export functionality for student lists where appropriate.
+
+---
+
+# 10. Online Examination System
+
+Create a complete online examination system.
+
+### Exam Features
+
+- Course-wise exams
+- Subject-wise exams
+- Chapter-wise practice
+- Mock tests
+- MCQ examinations
+- 25 questions
+- 50 questions
+- 100 questions
+- Custom question count
+- Timer
+- Four options for each question
+- Next / Previous navigation
+- Question palette
+- Mark for Review
+- Auto-save selected answers
+- Auto-submit when time ends
+- Submit confirmation
+
+### Exam Result
+
+After submission show:
+
+- Total Questions
+- Correct Answers
+- Wrong Answers
+- Unanswered Questions
+- Total Marks
+- Obtained Marks
+- Percentage
+- Grade
+- Pass / Fail
+- Exam Date
+- Performance Summary
+
+### Admin Exam Management
+
+Admin can:
+
+- Create Exam
+- Edit Exam
+- Delete Exam
+- Add Questions
+- Edit Questions
+- Add Options
+- Set Correct Answers
+- Set Marks
+- Set Negative Marks
+- Set Duration
+- Select Course
+- Select Subject
+- Set Passing Marks
+- Publish / Unpublish
+- Control Retake
+- View Student Attempts
+- View Results
+- Export Results
+
+Create a beautiful exam interface suitable for mobile and desktop.
+
+---
+
+# 11. Exam & Public Result Portal
+
+Create a public Exam & Result page.
+
+Students can search their results using:
+
+- Student ID
+- Roll Number
+- Exam ID
+
+Show results only after the admin publishes them.
+
+### Result Details
+
+- Institute Name
+- Student Name
+- Student ID
+- Roll Number
+- Course
+- Exam Name
+- Subject
+- Total Marks
+- Obtained Marks
+- Percentage
+- Grade
+- Pass / Fail
+- Exam Date
+- Result Publication Date
+
+Create a professional marksheet layout.
+
+Allow printing and PDF download of published results.
+
+Protect unpublished and private results.
+
+---
+
+# 12. Certificate Verification System
+
+Create a public certificate verification page.
+
+Students, employers or other users can verify certificates using:
+
+- Certificate Number
+- Student ID
+- QR Code
+
+Display:
+
+- Certificate Number
+- Student Name
+- Student ID
+- Course Name
+- Course Duration
+- Issue Date
+- Examination Result
+- Certificate Status
+- Institute Name
+
+Certificate Status:
+
+- Valid
+- Not Found
+- Revoked
+
+Admin can:
+
+- Create Certificate
+- Issue Certificate
+- Edit Certificate
+- Revoke Certificate
+- Verify Certificate
+- Generate Certificate Number
+- Generate QR Code
+- Upload Certificate PDF
+
+Each certificate QR code must open the official certificate verification page with the correct certificate ID.
+
+Do not display fake or unverified certificate information.
+
+---
+
+# 13. Scholarship System
+
+Create a professional Scholarship page.
+
+Include:
+
+- Merit Scholarship
+- Madhyamik Scholarship
+- Admission Scholarship
+- Special Scholarship
+- Free Admission Opportunities
+- Tuition Fee Discounts
+- Scholarship Examination
+- Scholarship Rules
+- Eligibility
+- Application Process
+- Scholarship Winners
+- Prize Details
+- Important Dates
+
+Admin can manage:
+
+- Scholarship Programs
+- Application Forms
+- Eligibility
+- Rules
+- Amount / Prize
+- Application Deadline
+- Scholarship Exam
+- Winners
+- Result
+- Published Notices
+
+Students can apply online for available scholarships.
+
+---
+
+# 14. Notice Board
+
+Create a dynamic Notice Board.
+
+Notice categories:
+
+- Admission
+- Examination
+- Results
+- Scholarship
+- Class Schedule
+- Holiday
+- Student Notice
+- Competition
+- Events
+- General Announcement
+
+Every notice should include:
+
+- Title
+- Category
+- Description
+- Publish Date
+- Important Date
+- Attachment PDF
+- Notice Image
+- Pin Important Notice
+
+Admin can add, edit, delete, publish and unpublish notices.
+
+Students should receive relevant notices in their dashboard.
+
+---
+
+# 15. Gallery
+
+Create a professional image and video gallery.
+
+Categories:
+
+- Institute
+- Computer Lab
+- Classroom
+- Students
+- Events
+- Seminars
+- Competitions
+- Prize Distribution
+- Certificate Distribution
+- Examinations
+- Admission Events
+- Activities
+- Videos
+
+Features:
+
+- Image upload
+- Video upload or video link
+- Category filter
+- Responsive grid
+- Image lightbox
+- Full-screen preview
+- Admin gallery management
+
+---
+
+# 16. Student Reviews & Testimonials
+
+Create a student review system.
+
+Students can submit:
+
+- Student Name
+- Student Photo
+- Course
+- Rating
+- Review
+- Date
+
+Admin approval must be required before a review appears publicly.
+
+Display approved reviews in beautiful testimonial cards.
+
+---
+
+# 17. Attendance Management System
+
+Create an attendance management system.
+
+Admin / authorized teachers can:
+
+- Select Course
+- Select Batch
+- Select Class Date
+- Mark Present
+- Mark Absent
+- Edit Attendance
+- View Daily Attendance
+- View Monthly Attendance
+- Search Student
+
+Student portal should show:
+
+- Total Classes
+- Present
+- Absent
+- Attendance Percentage
+- Attendance History
+
+---
+
+# 18. Class Routine System
+
+Create a Class Routine page.
+
+Routine information:
+
+- Course
+- Batch
+- Day
+- Class Date
+- Start Time
+- End Time
+- Subject
+- Teacher
+- Room
+- Class Status
+
+Admin can add, edit and delete routines.
+
+Students should see their own batch routine in the Student Portal.
+
+---
+
+# 19. Study Materials
+
+Create a complete digital study material library.
+
+Categories:
+
+- Computer Theory
+- Practical Notes
+- MS Word
+- MS Excel
+- MS PowerPoint
+- Advanced Excel
+- Tally & GST
+- Computer Typing
+- Graphic Design
+- Web Design
+- Programming
+- AI & Digital Technology
+- Electrician
+- Pharmacy Education Materials (where appropriate)
+- Question Papers
+- Previous Exam Papers
+- Books
+- PDFs
+- Tutorials
+- Videos
+- Syllabus
+- Assignments
+
+Features:
+
+- Search
+- Course Filter
+- Subject Filter
+- PDF Viewer
+- Download
+- Video Player / External Video Link
+- Material Details
+
+Admin can upload, edit, delete, categorize and publish materials.
+
+Restrict materials to the appropriate students or courses if necessary.
+
+---
+
+# 20. Typing Practice System
+
+Create a professional interactive typing practice platform.
+
+Support:
+
+- English Typing
+- Bengali Typing
+- Beginner
+- Intermediate
+- Advanced
+- Paragraph Practice
+- Word Practice
+- Sentence Practice
+
+Typing Duration:
+
+- 1 Minute
+- 3 Minutes
+- 5 Minutes
+- 10 Minutes
+- Custom Time
+
+### Typing Result
+
+Display:
+
+- Words Per Minute (WPM)
+- Characters Per Minute (CPM)
+- Accuracy
+- Correct Words
+- Wrong Words
+- Total Words
+- Mistakes
+- Score
+- Time Taken
+
+Save typing performance history for logged-in students.
+
+Create a leaderboard for student typing scores.
+
+---
+
+# 21. Computer Practice Center
+
+Create a dedicated Computer Practice Center page.
+
+Explain the lifetime computer practice facility.
+
+Facilities:
+
+- Lifetime Practice Card
+- Computer Practice
+- Free Wi-Fi
+- Individual Computer Access
+- Practical Learning
+- MS Office Practice
+- Typing Practice
+- Internet Practice
+- Programming Practice
+- Digital Technology Practice
+
+Include:
+
+- Practice Center Introduction
+- Facilities
+- Available Timing
+- Practice Rules
+- Student Eligibility
+- Practice Registration
+- Lifetime Practice Card Information
+- Contact Information
+
+Admin can manage practice center access and student registrations.
+
+---
+
+# 22. Franchise / Partner With Us
+
+Create a professional dedicated Franchise page.
+
+Headline:
+
+**BUILD YOUR OWN EDUCATIONAL CENTER WITH SUCCESS COMPUTER INSTITUTE**
+
+Subheadline:
+
+Become an education partner and grow your own computer training center with our academic and operational support.
+
+### Why Become a Partner?
+
+- Educational Business Opportunity
+- Institute Branding Support
+- Course Guidance
+- Training Support
+- Admission Guidance
+- Marketing Support
+- Student Management Guidance
+- Examination Support
+- Academic Support
+- Digital Platform Support
+- Educational Resources
+- Ongoing Assistance
+
+Only advertise services and benefits that the institute can actually provide.
+
+### Franchise Information
+
+- About Franchise
+- Partnership Benefits
+- Available Courses
+- Infrastructure Requirements
+- Computer Lab Requirements
+- Eligibility
+- Partnership Process
+- Training Support
+- Marketing Support
+- Frequently Asked Questions
+- Contact Information
+
+### Franchise Application Form
+
+- Applicant Name
+- Father's Name
+- Mobile Number
+- WhatsApp Number
+- Email
+- Address
+- Village
+- Post Office
+- District
+- State
+- PIN Code
+- Qualification
+- Occupation
+- Proposed Center Name
+- Proposed Center Location
+- Number of Rooms
+- Number of Computers
+- Available Infrastructure
+- Optional Investment Capacity
+- Why You Want to Become a Partner
+- Document Upload (Optional)
+- Terms & Conditions
+
+### Franchise Application Status
+
+- Pending
+- Under Review
+- Contacted
+- Approved
+- Rejected
+
+### Franchise Admin System
+
+Admin can:
+
+- View Applications
+- Search Applications
+- Filter Applications
+- Review Applicant Details
+- Add Internal Notes
+- Contact Applicant
+- Change Status
+- Approve / Reject
+- Generate Franchise ID after approval
+- Export Application Data
+
+Show a prominent Become a Franchise Partner button on the homepage.
+
+---
+
+# 23. Contact Us Page
+
+Create a professional Contact Us page.
+
+Display:
+
+**SUCCESS COMPUTER INSTITUTE**
+
+Address: Kalukhali Bypass More, Bhagwangola, Murshidabad, West Bengal – 742135
+
+Phone: 6369026191
+
+WhatsApp: 6369026191
+
+Email: scircsm@gmail.com
+
+Include:
+
+- Contact Form
+- Name
+- Mobile
+- Email
+- Subject
+- Message
+- Send Message Button
+- Call Now Button
+- WhatsApp Button
+- Google Maps Location
+- Directions
+- Office / Institute Hours
+
+Save contact form submissions to the database and display them in Admin Panel.
+
+---
+
+# 24. FAQ System
+
+Create a Frequently Asked Questions page.
+
+Topics:
+
+- Institute Information
+- Computer Courses
+- Others Courses
+- Hotel Management
+- D.Pharm
+- B.Pharm
+- Class 10
+- Class 12
+- Electrician Course
+- Admission
+- Course Fees
+- Course Duration
+- Eligibility
+- Examinations
+- Certificates
+- Scholarship
+- Student Login
+- Computer Practice
+- Lifetime Practice Facility
+- Franchise
+
+Admin can add, edit, delete and publish FAQs.
+
+---
+
+# 25. Admin Dashboard
+
+Create a secure professional Admin Panel with a modern sidebar dashboard.
+
+### Dashboard Statistics
+
+Show:
+
+- Total Students
+- Active Students
+- New Admissions
+- Pending Admissions
+- Total Courses
+- Franchise Applications
+- Pending Franchise Applications
+- Total Exams
+- Published Results
+- Certificates Issued
+- Attendance Overview
+- Fees Collected
+- Fees Due
+- Scholarship Applications
+- Recent Activities
+
+Use professional charts and graphs.
+
+### Admin Sidebar
+
+- Dashboard
+- Student Management
+- Online Admissions
+- Courses Management
+- Course Categories
+- Franchise Applications
+- Attendance
+- Class Routine
+- Examination Management
+- Questions Management
+- Results Management
+- Certificate Management
+- Fees Management
+- Scholarship Management
+- Study Materials
+- Notice Board
+- Gallery
+- Student Reviews
+- Typing Practice
+- Computer Practice
+- ID Card Generator
+- Download Center
+- Notifications
+- Contact Messages
+- FAQ Management
+- Achievements
+- Website Settings
+- User & Role Management
+- Backup / Data Management
+- Logout
+
+All management features must be functional and connected to the database.
+
+---
+
+# 26. Fees Management System
+
+Create a complete student fees management system.
+
+Features:
+
+- Course Fee
+- Admission Fee
+- Total Fee
+- Paid Fee
+- Due Fee
+- Installment Payment
+- Payment Date
+- Payment Method
+- Payment History
+- Partial Payment
+- Fee Receipt
+- Printable Receipt
+- Student Fee Status
+
+Admin can add payments, edit records, view pending dues and generate receipts.
+
+Students can only view their own fees and payment history.
+
+---
+
+# 27. Student ID Card Generator
+
+Create a professional student ID card generator.
+
+### ID Card Front
+
+- Institute Logo
+- SUCCESS COMPUTER INSTITUTE
+- Student Photo
+- Student Name
+- Student ID
+- Course
+- Batch
+- Admission Date
+- Validity
+- QR Code
+
+### ID Card Back
+
+- Institute Address
+- Phone Number
+- Student Instructions
+- QR Code / Verification
+- Emergency / Contact Information
+
+Features:
+
+- Card Preview
+- Print
+- PDF Download
+- Standard ID card size
+- PVC card compatible layout
+- Admin can customize design
+
+---
+
+# 28. Download Center
+
+Create a centralized Download Center.
+
+Include:
+
+- Admission Forms
+- Course Forms
+- Syllabus
+- Study Materials
+- Notices
+- Class Routine
+- Question Papers
+- Results
+- Marksheets
+- Certificates
+- Student Documents
+- Scholarship Forms
+- Rules & Regulations
+
+Admin can upload and organize files.
+
+---
+
+# 29. Achievements & Success Stories
+
+Create a dedicated Achievements section.
+
+Display:
+
+- Topper Students
+- Examination Achievements
+- Scholarship Winners
+- Competition Winners
+- Prize Winners
+- Certificates
+- Awards
+- Student Success Stories
+- Institute Events
+
+Admin can add photos, names, descriptions, dates and achievements.
+
+---
+
+# 30. Notification System
+
+Create an internal notification system.
+
+Notifications for:
+
+- Admission Updates
+- Exam Announcements
+- Result Publication
+- New Study Materials
+- Class Updates
+- Attendance Updates
+- Fee Reminders
+- Scholarship Updates
+- Notices
+- Events
+
+Features:
+
+- Notification Bell
+- Unread Count
+- Notification List
+- Mark as Read
+- Notification History
+
+Allow future integration for Email and Push Notifications.
+
+---
+
+# 31. Search System
+
+Create a website-wide search system.
+
+Search:
+
+- Courses
+- Notices
+- Study Materials
+- FAQs
+- Results
+- Downloads
+- Gallery
+- Achievements
+
+Create instant search suggestions and relevant search results.
+
+---
+
+# 32. Website Footer
+
+Create a professional footer containing:
+
+### Institute
+
+SUCCESS COMPUTER INSTITUTE
+
+Short description of the institute.
+
+### Quick Links
+
+- Home
+- About Us
+- All Courses
+- Online Admission
+- Scholarship
+- Notice Board
+- Exam & Results
+- Certificate Verification
+- Student Login
+- Franchise
+- Contact Us
+
+### Course Links
+
+- Computer Courses
+- Others Courses
+- Electrician Course
+- Hotel Management
+- D.Pharm
+- B.Pharm
+- Secondary Education
+- Higher Secondary Education
+
+### Contact Details
+
+- Phone
+- WhatsApp
+- Email
+- Address
+
+### Social Media
+
+Admin can configure social media links.
+
+### Legal Links
+
+- Privacy Policy
+- Terms & Conditions
+- Admission Policy
+- Refund Policy
+- Student Rules
+- Website Disclaimer
+- Data Protection Policy
+
+---
+
+# 33. Legal & Policy Pages
+
+Create professionally written editable pages for:
+
+- Privacy Policy
+- Terms & Conditions
+- Admission Policy
+- Refund Policy
+- Student Rules
+- Certificate Disclaimer
+- Website Disclaimer
+- Data Protection Policy
+
+Admin can edit page content.
+
+---
+
+# 34. Backend & Database
+
+Use **Supabase** as the backend if supported by the project.
+
+Set up:
+
+- Database
+- Authentication
+- Storage
+- User Profiles
+- Student Accounts
+- Admin Accounts
+- Teacher Accounts
+- Course Management
+- Course Categories
+- Admissions
+- Franchise Applications
+- Exams
+- Questions
+- Exam Attempts
+- Results
+- Certificates
+- Attendance
+- Class Routine
+- Fees
+- Payments
+- Notices
+- Study Materials
+- Gallery
+- Reviews
+- Scholarship Applications
+- Notifications
+- Contact Messages
+- FAQ
+- Achievements
+
+Create proper database relationships, unique identifiers, indexes, timestamps and validation.
+
+### Security
+
+- Secure authentication
+- Role-based permissions
+- Row Level Security (RLS)
+- Students can access only their own private records
+- Teachers can access only authorized records
+- Admin can manage authorized data
+- Protect private student data
+- Secure file uploads
+- Validate all form submissions
+- Never expose private credentials or secret API keys
+- Use proper authorization checks for all database operations
+
+---
+
+# 35. User Roles
+
+Create the following roles:
+
+### Super Admin
+
+Full website and database management access.
+
+### Admin
+
+Manage students, admissions, courses, notices, exams, results and other assigned sections.
+
+### Teacher
+
+Manage assigned students, attendance, class routine, exams and academic activities according to permissions.
+
+### Student
+
+Access only their own profile, course, attendance, fees, exams, results, notices and learning materials.
+
+---
+
+# 36. Functional Requirements
+
+Every button must work.
+
+Every form must have:
+
+- Validation
+- Error Messages
+- Loading State
+- Success State
+- Database Submission
+
+Every navigation link must work.
+
+Every course card must open the correct course details page.
+
+Admission applications must be saved to the database.
+
+Franchise applications must be saved to the database.
+
+Student login must work.
+
+Admin login must work.
+
+Exams must work.
+
+Results must be calculated correctly.
+
+Certificate verification must work.
+
+Search must work.
+
+Downloads must work.
+
+QR codes must work.
+
+Admin controls must work.
+
+Use real backend data wherever implemented. Do not show fake success messages for actions that were not actually completed.
+
+Create proper empty states, error states, loading skeletons and success messages.
+
+---
+
+# 37. Important Website Exclusions
+
+This website is exclusively for education, academic courses, computer training, student management and educational franchise expansion.
+
+**Do not create any Online Services section.**
+
+Do not add:
+
+- PAN Card Services
+- Aadhaar Services
+- Voter Card Services
+- Ration Card Services
+- Xerox
+- Printing
+- Lamination
+- Ticket Booking
+- Online Service Center
+- Any unrelated digital service business
+
+Do not add “Online Service Center” to the institute name, navbar, footer, homepage, course pages or any other section.
+
+---
+
+# 38. Responsive & Performance Requirements
+
+Make the complete website:
+
+- Mobile Friendly
+- Tablet Friendly
+- Desktop Friendly
+- SEO Optimized
+- Fast Loading
+- Accessible
+- Secure
+- Easy to Navigate
+
+Use optimized images, responsive layouts, modern components and clean code.
+
+All forms and dashboards must work properly on mobile devices.
+
+---
+
+# 39. Development Instructions
+
+Build the website in a structured way with reusable components and a clean design system.
+
+Prioritize a polished user experience.
+
+Do not simplify the website into a basic template.
+
+Do not omit any major feature mentioned in this prompt.
+
+If the project is too large to complete in one generation, build it in phases but preserve the full architecture and requirements.
+
+### Phase 1
+
+Build the public website, homepage, About Us, course categories, course detail pages, Electrician Course, Others Courses, Contact, Gallery, Notice Board, Scholarship and Franchise pages.
+
+### Phase 2
+
+Build backend integration, admin dashboard, student management, online admission, course management, franchise management, attendance, routine and fees.
+
+### Phase 3
+
+Build Student Portal, online examinations, results, certificate verification, study materials and downloads.
+
+### Phase 4
+
+Build Typing Practice, Computer Practice Center, notifications, analytics, ID card generator and advanced management features.
+
+Keep the same design system, database architecture and navigation throughout all phases.
+
+Make the website visually premium, trustworthy, modern and professional.
+
+**Final Goal:** SUCCESS COMPUTER INSTITUTE should have a complete digital education platform where prospective students can explore courses and apply online, enrolled students can log in and manage their education, teachers can handle academic activities, and the institute administration can control the entire website and education management system from a secure Admin Dashboard.
